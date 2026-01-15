@@ -1,0 +1,841 @@
+{
+  "project_name": "MenuApp",
+  "version": "1.0.0",
+  "last_updated": "2026-01-15",
+  "project_structure": {
+    "frontend": {
+      "root_directory": "/frontend",
+      "framework": "React",
+      "files": [
+        {
+          "path": "/frontend/package.json",
+          "type": "configuration",
+          "description": "Frontend dependencies and scripts configuration"
+        },
+        {
+          "path": "/frontend/vite.config.js",
+          "type": "configuration",
+          "description": "Vite build tool configuration"
+        },
+        {
+          "path": "/frontend/.env.example",
+          "type": "configuration",
+          "description": "Environment variables template"
+        },
+        {
+          "path": "/frontend/index.html",
+          "type": "html",
+          "description": "Main HTML entry point"
+        },
+        {
+          "path": "/frontend/src/main.jsx",
+          "type": "javascript",
+          "description": "React application entry point"
+        },
+        {
+          "path": "/frontend/src/App.jsx",
+          "type": "component",
+          "description": "Root React component with routing setup"
+        },
+        {
+          "path": "/frontend/src/App.css",
+          "type": "stylesheet",
+          "description": "Global application styles"
+        }
+      ],
+      "directories": {
+        "components": {
+          "path": "/frontend/src/components",
+          "description": "Reusable React components",
+          "files": [
+            {
+              "path": "/frontend/src/components/ProductList/ProductList.jsx",
+              "type": "component",
+              "description": "Displays list of products, optionally filtered by category"
+            },
+            {
+              "path": "/frontend/src/components/ProductList/ProductList.module.css",
+              "type": "stylesheet",
+              "description": "Styles for ProductList component"
+            },
+            {
+              "path": "/frontend/src/components/CategoryTabs/CategoryTabs.jsx",
+              "type": "component",
+              "description": "Navigation tabs for product categories (Cafés, Bebidas, Lanches)"
+            },
+            {
+              "path": "/frontend/src/components/CategoryTabs/CategoryTabs.module.css",
+              "type": "stylesheet",
+              "description": "Styles for CategoryTabs component"
+            },
+            {
+              "path": "/frontend/src/components/ProductCard/ProductCard.jsx",
+              "type": "component",
+              "description": "Individual product card with image, details, and add button"
+            },
+            {
+              "path": "/frontend/src/components/ProductCard/ProductCard.module.css",
+              "type": "stylesheet",
+              "description": "Styles for ProductCard component"
+            },
+            {
+              "path": "/frontend/src/components/ObservationModal/ObservationModal.jsx",
+              "type": "component",
+              "description": "Modal dialog for adding custom observations to products"
+            },
+            {
+              "path": "/frontend/src/components/ObservationModal/ObservationModal.module.css",
+              "type": "stylesheet",
+              "description": "Styles for ObservationModal component"
+            },
+            {
+              "path": "/frontend/src/components/ShoppingCart/ShoppingCart.jsx",
+              "type": "component",
+              "description": "Shopping cart display with items, totals, and checkout button"
+            },
+            {
+              "path": "/frontend/src/components/ShoppingCart/ShoppingCart.module.css",
+              "type": "stylesheet",
+              "description": "Styles for ShoppingCart component"
+            },
+            {
+              "path": "/frontend/src/components/CartItem/CartItem.jsx",
+              "type": "component",
+              "description": "Individual cart item with quantity controls and remove button"
+            },
+            {
+              "path": "/frontend/src/components/CartItem/CartItem.module.css",
+              "type": "stylesheet",
+              "description": "Styles for CartItem component"
+            },
+            {
+              "path": "/frontend/src/components/OrderConfirmation/OrderConfirmation.jsx",
+              "type": "component",
+              "description": "Success message displayed after order placement"
+            },
+            {
+              "path": "/frontend/src/components/OrderConfirmation/OrderConfirmation.module.css",
+              "type": "stylesheet",
+              "description": "Styles for OrderConfirmation component"
+            },
+            {
+              "path": "/frontend/src/components/Header/Header.jsx",
+              "type": "component",
+              "description": "Application header with branding and cart icon"
+            },
+            {
+              "path": "/frontend/src/components/Header/Header.module.css",
+              "type": "stylesheet",
+              "description": "Styles for Header component"
+            },
+            {
+              "path": "/frontend/src/components/LoadingSpinner/LoadingSpinner.jsx",
+              "type": "component",
+              "description": "Reusable loading indicator component"
+            },
+            {
+              "path": "/frontend/src/components/ErrorMessage/ErrorMessage.jsx",
+              "type": "component",
+              "description": "Reusable error message display component"
+            }
+          ]
+        },
+        "pages": {
+          "path": "/frontend/src/pages",
+          "description": "Page-level components for routing",
+          "files": [
+            {
+              "path": "/frontend/src/pages/MenuPage/MenuPage.jsx",
+              "type": "page",
+              "description": "Main menu page with product listing and categories"
+            },
+            {
+              "path": "/frontend/src/pages/CartPage/CartPage.jsx",
+              "type": "page",
+              "description": "Shopping cart page with checkout functionality"
+            },
+            {
+              "path": "/frontend/src/pages/OrderSuccessPage/OrderSuccessPage.jsx",
+              "type": "page",
+              "description": "Order confirmation success page"
+            }
+          ]
+        },
+        "context": {
+          "path": "/frontend/src/context",
+          "description": "React Context for state management",
+          "files": [
+            {
+              "path": "/frontend/src/context/ProductContext.jsx",
+              "type": "context",
+              "description": "Context for managing product state and API calls"
+            },
+            {
+              "path": "/frontend/src/context/CartContext.jsx",
+              "type": "context",
+              "description": "Context for managing shopping cart state and operations"
+            },
+            {
+              "path": "/frontend/src/context/UIContext.jsx",
+              "type": "context",
+              "description": "Context for managing UI state (modals, active tabs, etc.)"
+            }
+          ]
+        },
+        "services": {
+          "path": "/frontend/src/services",
+          "description": "API communication services",
+          "files": [
+            {
+              "path": "/frontend/src/services/api.js",
+              "type": "service",
+              "description": "Axios instance configuration and base API setup"
+            },
+            {
+              "path": "/frontend/src/services/productService.js",
+              "type": "service",
+              "description": "Product-related API calls (getProducts, getProductsByCategory)"
+            },
+            {
+              "path": "/frontend/src/services/orderService.js",
+              "type": "service",
+              "description": "Order-related API calls (createOrder)"
+            }
+          ]
+        },
+        "utils": {
+          "path": "/frontend/src/utils",
+          "description": "Utility functions and helpers",
+          "files": [
+            {
+              "path": "/frontend/src/utils/formatters.js",
+              "type": "utility",
+              "description": "Formatting functions (currency, dates, etc.)"
+            },
+            {
+              "path": "/frontend/src/utils/validators.js",
+              "type": "utility",
+              "description": "Input validation functions"
+            },
+            {
+              "path": "/frontend/src/utils/constants.js",
+              "type": "utility",
+              "description": "Application constants (categories, API endpoints, etc.)"
+            }
+          ]
+        },
+        "hooks": {
+          "path": "/frontend/src/hooks",
+          "description": "Custom React hooks",
+          "files": [
+            {
+              "path": "/frontend/src/hooks/useProducts.js",
+              "type": "hook",
+              "description": "Custom hook for fetching and managing products"
+            },
+            {
+              "path": "/frontend/src/hooks/useCart.js",
+              "type": "hook",
+              "description": "Custom hook for cart operations"
+            }
+          ]
+        },
+        "assets": {
+          "path": "/frontend/src/assets",
+          "description": "Static assets (images, icons, fonts)",
+          "subdirectories": [
+            "/frontend/src/assets/images",
+            "/frontend/src/assets/icons",
+            "/frontend/src/assets/fonts"
+          ]
+        },
+        "tests": {
+          "path": "/frontend/src/__tests__",
+          "description": "Frontend test files",
+          "files": [
+            {
+              "path": "/frontend/src/__tests__/components/ProductCard.test.jsx",
+              "type": "test",
+              "description": "Unit tests for ProductCard component"
+            },
+            {
+              "path": "/frontend/src/__tests__/components/ShoppingCart.test.jsx",
+              "type": "test",
+              "description": "Unit tests for ShoppingCart component"
+            },
+            {
+              "path": "/frontend/src/__tests__/context/CartContext.test.jsx",
+              "type": "test",
+              "description": "Tests for CartContext"
+            },
+            {
+              "path": "/frontend/src/__tests__/services/orderService.test.js",
+              "type": "test",
+              "description": "Tests for order service API calls"
+            }
+          ]
+        }
+      }
+    },
+    "backend": {
+      "root_directory": "/backend",
+      "framework": "Express.js (Node.js)",
+      "files": [
+        {
+          "path": "/backend/package.json",
+          "type": "configuration",
+          "description": "Backend dependencies and scripts"
+        },
+        {
+          "path": "/backend/.env.example",
+          "type": "configuration",
+          "description": "Environment variables template"
+        },
+        {
+          "path": "/backend/server.js",
+          "type": "javascript",
+          "description": "Main server entry point"
+        }
+      ],
+      "directories": {
+        "config": {
+          "path": "/backend/src/config",
+          "description": "Configuration files",
+          "files": [
+            {
+              "path": "/backend/src/config/database.js",
+              "type": "configuration",
+              "description": "Database connection configuration"
+            },
+            {
+              "path": "/backend/src/config/cors.js",
+              "type": "configuration",
+              "description": "CORS configuration"
+            },
+            {
+              "path": "/backend/src/config/constants.js",
+              "type": "configuration",
+              "description": "Application constants"
+            }
+          ]
+        },
+        "controllers": {
+          "path": "/backend/src/controllers",
+          "description": "Request handlers",
+          "files": [
+            {
+              "path": "/backend/src/controllers/productController.js",
+              "type": "controller",
+              "description": "Product-related request handlers (getAllProducts, getProductsByCategory)"
+            },
+            {
+              "path": "/backend/src/controllers/orderController.js",
+              "type": "controller",
+              "description": "Order-related request handlers (createOrder, getOrderById)"
+            }
+          ]
+        },
+        "services": {
+          "path": "/backend/src/services",
+          "description": "Business logic layer",
+          "files": [
+            {
+              "path": "/backend/src/services/productService.js",
+              "type": "service",
+              "description": "Product business logic and data transformation"
+            },
+            {
+              "path": "/backend/src/services/orderService.js",
+              "type": "service",
+              "description": "Order processing business logic and validation"
+            }
+          ]
+        },
+        "models": {
+          "path": "/backend/src/models",
+          "description": "Database models/schemas",
+          "files": [
+            {
+              "path": "/backend/src/models/Product.js",
+              "type": "model",
+              "description": "Product model definition"
+            },
+            {
+              "path": "/backend/src/models/Order.js",
+              "type": "model",
+              "description": "Order model definition"
+            },
+            {
+              "path": "/backend/src/models/OrderItem.js",
+              "type": "model",
+              "description": "OrderItem model definition"
+            }
+          ]
+        },
+        "routes": {
+          "path": "/backend/src/routes",
+          "description": "API route definitions",
+          "files": [
+            {
+              "path": "/backend/src/routes/index.js",
+              "type": "route",
+              "description": "Main router aggregating all routes"
+            },
+            {
+              "path": "/backend/src/routes/productRoutes.js",
+              "type": "route",
+              "description": "Product endpoints routing"
+            },
+            {
+              "path": "/backend/src/routes/orderRoutes.js",
+              "type": "route",
+              "description": "Order endpoints routing"
+            }
+          ]
+        },
+        "middleware": {
+          "path": "/backend/src/middleware",
+          "description": "Express middleware",
+          "files": [
+            {
+              "path": "/backend/src/middleware/errorHandler.js",
+              "type": "middleware",
+              "description": "Global error handling middleware"
+            },
+            {
+              "path": "/backend/src/middleware/requestValidator.js",
+              "type": "middleware",
+              "description": "Request validation middleware"
+            },
+            {
+              "path": "/backend/src/middleware/logger.js",
+              "type": "middleware",
+              "description": "Request logging middleware"
+            }
+          ]
+        },
+        "validators": {
+          "path": "/backend/src/validators",
+          "description": "Input validation schemas",
+          "files": [
+            {
+              "path": "/backend/src/validators/orderValidator.js",
+              "type": "validator",
+              "description": "Order creation validation schema"
+            },
+            {
+              "path": "/backend/src/validators/productValidator.js",
+              "type": "validator",
+              "description": "Product validation schema"
+            }
+          ]
+        },
+        "utils": {
+          "path": "/backend/src/utils",
+          "description": "Utility functions",
+          "files": [
+            {
+              "path": "/backend/src/utils/responseFormatter.js",
+              "type": "utility",
+              "description": "Standardized API response formatting"
+            },
+            {
+              "path": "/backend/src/utils/errorCodes.js",
+              "type": "utility",
+              "description": "Error code constants"
+            }
+          ]
+        },
+        "tests": {
+          "path": "/backend/src/__tests__",
+          "description": "Backend test files",
+          "files": [
+            {
+              "path": "/backend/src/__tests__/controllers/productController.test.js",
+              "type": "test",
+              "description": "Tests for product controller"
+            },
+            {
+              "path": "/backend/src/__tests__/controllers/orderController.test.js",
+              "type": "test",
+              "description": "Tests for order controller"
+            },
+            {
+              "path": "/backend/src/__tests__/services/orderService.test.js",
+              "type": "test",
+              "description": "Tests for order service logic"
+            },
+            {
+              "path": "/backend/src/__tests__/integration/api.test.js",
+              "type": "test",
+              "description": "Integration tests for API endpoints"
+            }
+          ]
+        }
+      }
+    },
+    "database": {
+      "type": "PostgreSQL",
+      "description": "Relational database for storing products and orders",
+      "tables": [
+        {
+          "name": "products",
+          "description": "Stores all cafeteria products",
+          "columns": [
+            {
+              "name": "id",
+              "type": "SERIAL",
+              "constraints": "PRIMARY KEY",
+              "description": "Unique product identifier"
+            },
+            {
+              "name": "name",
+              "type": "VARCHAR(255)",
+              "constraints": "NOT NULL",
+              "description": "Product name"
+            },
+            {
+              "name": "description",
+              "type": "TEXT",
+              "constraints": "",
+              "description": "Product description"
+            },
+            {
+              "name": "category",
+              "type": "VARCHAR(50)",
+              "constraints": "NOT NULL",
+              "description": "Product category (cafés, bebidas, lanches)"
+            },
+            {
+              "name": "price",
+              "type": "DECIMAL(10,2)",
+              "constraints": "NOT NULL",
+              "description": "Product price"
+            },
+            {
+              "name": "image_url",
+              "type": "VARCHAR(500)",
+              "constraints": "",
+              "description": "URL to product image"
+            },
+            {
+              "name": "available",
+              "type": "BOOLEAN",
+              "constraints": "DEFAULT true",
+              "description": "Product availability status"
+            },
+            {
+              "name": "created_at",
+              "type": "TIMESTAMP",
+              "constraints": "DEFAULT CURRENT_TIMESTAMP",
+              "description": "Record creation timestamp"
+            },
+            {
+              "name": "updated_at",
+              "type": "TIMESTAMP",
+              "constraints": "DEFAULT CURRENT_TIMESTAMP",
+              "description": "Record update timestamp"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "idx_products_category",
+              "columns": ["category"],
+              "description": "Index for category filtering"
+            }
+          ]
+        },
+        {
+          "name": "orders",
+          "description": "Stores customer orders",
+          "columns": [
+            {
+              "name": "id",
+              "type": "SERIAL",
+              "constraints": "PRIMARY KEY",
+              "description": "Unique order identifier"
+            },
+            {
+              "name": "order_number",
+              "type": "VARCHAR(50)",
+              "constraints": "UNIQUE NOT NULL",
+              "description": "Human-readable order number"
+            },
+            {
+              "name": "total_amount",
+              "type": "DECIMAL(10,2)",
+              "constraints": "NOT NULL",
+              "description": "Total order amount"
+            },
+            {
+              "name": "status",
+              "type": "VARCHAR(50)",
+              "constraints": "DEFAULT 'pending'",
+              "description": "Order status (pending, confirmed, completed, cancelled)"
+            },
+            {
+              "name": "created_at",
+              "type": "TIMESTAMP",
+              "constraints": "DEFAULT CURRENT_TIMESTAMP",
+              "description": "Order creation timestamp"
+            },
+            {
+              "name": "updated_at",
+              "type": "TIMESTAMP",
+              "constraints": "DEFAULT CURRENT_TIMESTAMP",
+              "description": "Order update timestamp"
+            }
+          ],
+          "indexes": []
+        },
+        {
+          "name": "order_items",
+          "description": "Stores individual items within orders",
+          "columns": [
+            {
+              "name": "id",
+              "type": "SERIAL",
+              "constraints": "PRIMARY KEY",
+              "description": "Unique order item identifier"
+            },
+            {
+              "name": "order_id",
+              "type": "INTEGER",
+              "constraints": "REFERENCES orders(id) ON DELETE CASCADE",
+              "description": "Foreign key to orders table"
+            },
+            {
+              "name": "product_id",
+              "type": "INTEGER",
+              "constraints": "REFERENCES products(id)",
+              "description": "Foreign key to products table"
+            },
+            {
+              "name": "product_name",
+              "type": "VARCHAR(255)",
+              "constraints": "NOT NULL",
+              "description": "Product name snapshot"
+            },
+            {
+              "name": "product_price",
+              "type": "DECIMAL(10,2)",
+              "constraints": "NOT NULL",
+              "description": "Product price snapshot"
+            },
+            {
+              "name": "quantity",
+              "type": "INTEGER",
+              "constraints": "NOT NULL",
+              "description": "Quantity ordered"
+            },
+            {
+              "name": "observations",
+              "type": "TEXT",
+              "constraints": "",
+              "description": "Customer observations/notes"
+            },
+            {
+              "name": "subtotal",
+              "type": "DECIMAL(10,2)",
+              "constraints": "NOT NULL",
+              "description": "Subtotal for this item (price * quantity)"
+            },
+            {
+              "name": "created_at",
+              "type": "TIMESTAMP",
+              "constraints": "DEFAULT CURRENT_TIMESTAMP",
+              "description": "Record creation timestamp"
+            }
+          ],
+          "indexes": [
+            {
+              "name": "idx_order_items_order_id",
+              "columns": ["order_id"],
+              "description": "Index for order lookups"
+            }
+          ]
+        }
+      ],
+      "migrations": {
+        "path": "/database/migrations",
+        "description": "Database migration scripts",
+        "files": [
+          {
+            "path": "/database/migrations/001_create_products_table.sql",
+            "type": "migration",
+            "description": "Creates products table"
+          },
+          {
+            "path": "/database/migrations/002_create_orders_table.sql",
+            "type": "migration",
+            "description": "Creates orders table"
+          },
+          {
+            "path": "/database/migrations/003_create_order_items_table.sql",
+            "type": "migration",
+            "description": "Creates order_items table"
+          }
+        ]
+      },
+      "seeds": {
+        "path": "/database/seeds",
+        "description": "Database seed data for development",
+        "files": [
+          {
+            "path": "/database/seeds/products.sql",
+            "type": "seed",
+            "description": "Sample product data for all three categories"
+          }
+        ]
+      }
+    },
+    "shared": {
+      "description": "Shared resources and documentation",
+      "directories": {
+        "docs": {
+          "path": "/docs",
+          "description": "Project documentation",
+          "files": [
+            {
+              "path": "/docs/API.md",
+              "type": "documentation",
+              "description": "API endpoint documentation"
+            },
+            {
+              "path": "/docs/SETUP.md",
+              "type": "documentation",
+              "description": "Development environment setup instructions"
+            },
+            {
+              "path": "/docs/DEPLOYMENT.md",
+              "type": "documentation",
+              "description": "Deployment guidelines"
+            }
+          ]
+        }
+      },
+      "files": [
+        {
+          "path": "/README.md",
+          "type": "documentation",
+          "description": "Project overview and getting started guide"
+        },
+        {
+          "path": "/.gitignore",
+          "type": "configuration",
+          "description": "Git ignore patterns"
+        },
+        {
+          "path": "/.env.example",
+          "type": "configuration",
+          "description": "Environment variables template for entire project"
+        }
+      ]
+    },
+    "testing": {
+      "description": "End-to-end and integration test files",
+      "directories": {
+        "e2e": {
+          "path": "/e2e",
+          "description": "End-to-end tests",
+          "files": [
+            {
+              "path": "/e2e/cypress.config.js",
+              "type": "configuration",
+              "description": "Cypress configuration"
+            },
+            {
+              "path": "/e2e/cypress/e2e/order-flow.cy.js",
+              "type": "test",
+              "description": "E2E test for complete order flow"
+            },
+            {
+              "path": "/e2e/cypress/e2e/product-browsing.cy.js",
+              "type": "test",
+              "description": "E2E test for product browsing and filtering"
+            },
+            {
+              "path": "/e2e/cypress/e2e/cart-management.cy.js",
+              "type": "test",
+              "description": "E2E test for cart operations"
+            }
+          ]
+        }
+      }
+    },
+    "deployment": {
+      "description": "Deployment configuration files",
+      "files": [
+        {
+          "path": "/docker-compose.yml",
+          "type": "configuration",
+          "description": "Docker compose for local development"
+        },
+        {
+          "path": "/Dockerfile.frontend",
+          "type": "configuration",
+          "description": "Frontend Docker image definition"
+        },
+        {
+          "path": "/Dockerfile.backend",
+          "type": "configuration",
+          "description": "Backend Docker image definition"
+        },
+        {
+          "path": "/.github/workflows/ci.yml",
+          "type": "configuration",
+          "description": "GitHub Actions CI/CD pipeline"
+        }
+      ]
+    }
+  },
+  "key_integrations": [
+    {
+      "name": "Frontend to Backend API",
+      "description": "React frontend communicates with backend via REST API",
+      "endpoints_used": [
+        "GET /api/products",
+        "GET /api/products/:category",
+        "POST /api/orders"
+      ]
+    },
+    {
+      "name": "Backend to Database",
+      "description": "Backend services interact with PostgreSQL database",
+      "operations": [
+        "Query products by category",
+        "Insert new orders",
+        "Insert order items"
+      ]
+    }
+  ],
+  "development_workflow": {
+    "setup_steps": [
+      "Clone repository",
+      "Install frontend dependencies (npm install in /frontend)",
+      "Install backend dependencies (npm install in /backend)",
+      "Set up database (PostgreSQL)",
+      "Run migrations",
+      "Seed database with sample data",
+      "Configure environment variables",
+      "Start backend server",
+      "Start frontend development server"
+    ],
+    "development_commands": {
+      "frontend": {
+        "install": "cd frontend && npm install",
+        "dev": "cd frontend && npm run dev",
+        "build": "cd frontend && npm run build",
+        "test": "cd frontend && npm run test",
+        "lint": "cd frontend && npm run lint"
+      },
+      "backend": {
+        "install": "cd backend && npm install",
+        "dev": "cd backend && npm run dev",
+        "start": "cd backend && npm start",
+        "test": "cd backend && npm run test",
+        "migrate": "cd backend && npm run migrate"
+      }
+    }
+  }
+}

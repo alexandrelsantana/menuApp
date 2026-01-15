@@ -1,0 +1,4 @@
+Technical documentation - Integration
+Aplicação de frontend para um cardápio de cafewteria. nela terá uma listagem de produtos separados por cafés, bebidas gerais e lanches.
+Nessa etapa do desenvolvimento, nessário mockar todos os dados que for necessária comunicação com o backend. Por exemplo, o retorno de uma imagem de um produto.
+A integração será feita com endpoints REST para um backend com IP e porta que devem ser configuráveis em arquivo .env, entretanto, nesse primeiro momento, favor mockar os retornos para posterior desenvolvimento do backend.

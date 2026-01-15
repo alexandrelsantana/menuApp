@@ -1,0 +1,138 @@
+{
+  "project": {
+    "id": 69,
+    "name": "MenuApp",
+    "description": "Aplicação de cardápio para cafeteria.",
+    "category": "Web Application",
+    "status": "draft",
+    "current_step": 6,
+    "progress": 86,
+    "created_at": "2026-01-14T20:28:31.224916",
+    "updated_at": "2026-01-15T14:18:40.505083"
+  },
+  "project_data": {
+    "identification": {
+      "name": "MenuApp",
+      "category": "Web Application",
+      "gitBranch": "main",
+      "objective": "Criar um cardápio com todos os produtos de uma cafeteria para que seja possível realizar os pedidos por meio desta.",
+      "gitEnabled": true,
+      "gitRepoUrl": "git@github.com:alexandrelsantana/menuApp.git",
+      "description": "Aplicação de cardápio para cafeteria."
+    },
+    "definition": {
+      "database": [],
+      "security": [],
+      "techType": "Web Application",
+      "languages": [],
+      "dbSecurity": "",
+      "frameworks": [
+        "React"
+      ],
+      "uiLibraries": [],
+      "documentation": [],
+      "authentication": [],
+      "selectedAgents": [],
+      "testingFrameworks": [],
+      "deploymentPlatforms": []
+    },
+    "integrations": [
+      {
+        "id": "1768422525444",
+        "name": "BackendAPI",
+        "type": "REST API",
+        "objective": "comunicação do frontend com o backend através de REST API.",
+        "uploadedDocuments": [
+          {
+            "id": 8,
+            "mime_type": "text/plain",
+            "created_at": "2026-01-14T20:29:01.789510",
+            "processed_at": "2026-01-14T20:30:29.274272",
+            "document_name": "integration-technical_documentation.txt",
+            "error_message": null,
+            "parent_item_id": "1768422525444",
+            "file_size_bytes": 571,
+            "document_section": "integrations",
+            "original_filename": "integration-technical_documentation.txt",
+            "processing_status": "completed"
+          }
+        ]
+      }
+    ],
+    "functionalities": [
+      {
+        "id": "1768422692915",
+        "title": "Listagem produtos",
+        "category": "User Interface",
+        "priority": "medium",
+        "description": "Lista de todos os produtos disponíveis divididos em três categorias: \"cafés\", \"bebidas\" e \"lanches\".",
+        "uploadedDocuments": []
+      },
+      {
+        "id": "1768422762389",
+        "title": "Listagem produtos",
+        "category": "User Interface",
+        "priority": "medium",
+        "description": "Lista de todos os produtos disponíveis divididos em três categorias: \"cafés\", \"bebidas\" e \"lanches\".",
+        "uploadedDocuments": []
+      },
+      {
+        "id": "1768432606017",
+        "title": "Listagem produtos e adição ao carrinho",
+        "category": "User Interface",
+        "priority": "medium",
+        "description": "cada produto deve possuir um botão de adicionar ao carrinho com um sílbolo de \"soma\". Sempre que adicionado, deve abrir modal para adicionar observações ao produto, ao final ele será adicionado ao \"carrinho\".",
+        "uploadedDocuments": []
+      },
+      {
+        "id": "1768432636865",
+        "title": "carinho de compras",
+        "category": "User Interface",
+        "priority": "medium",
+        "description": "criar carrinho com a lista de todos os produtos escolhidos, sendo possivel alterar as quantidade e finalizar.",
+        "uploadedDocuments": []
+      },
+      {
+        "id": "1768432653566",
+        "title": "Criar pedido",
+        "category": "User Interface",
+        "priority": "medium",
+        "description": "Ao finalizar o carrinho, ele deve criar o pedido, mandando o pedido para o banco de dados.",
+        "uploadedDocuments": []
+      }
+    ],
+    "success_criteria": [],
+    "ai_conversation": {
+      "lastUpdate": "2026-01-15T14:18:39.557Z",
+      "messageCount": 1,
+      "conversationId": 83
+    },
+    "conclusion": {}
+  },
+  "user": {
+    "id": 9,
+    "name": "Alexandre Lima Santana",
+    "email": "asantana@sdnadigital.com",
+    "role": "User"
+  },
+  "conversations": [
+    {
+      "conversation_id": 83,
+      "agent_id": 1,
+      "agent_name": "analyst_agent",
+      "created_at": "2026-01-14T23:18:59.920292+00:00",
+      "messages": [
+        {
+          "message_id": 128,
+          "role": "agent",
+          "content": "Hey, thanks for sharing your MenuApp project with me! I love that you've chosen React for your web application, it's a great framework for building interactive UIs. For your \"Criar pedido\" functionality, will the order be sent to the kitchen or bar directly, or will it need to be manually confirmed by staff before preparation begins?",
+          "created_at": "2026-01-14T23:19:01.533246+00:00"
+        }
+      ]
+    }
+  ],
+  "export_metadata": {
+    "exported_at": "2026-01-15T14:18:41.936443Z",
+    "export_version": "1.0"
+  }
+}

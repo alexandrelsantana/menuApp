@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-01-14T20:30:29.327131Z",
+  "project_id": 69,
+  "total_documents": 1,
+  "documents": [
+    {
+      "id": 8,
+      "section": "integrations",
+      "parent_item_id": "1768422525444",
+      "filename": "integration-technical_documentation.txt",
+      "file_path": ".documents/8_integration-technical_documentation.txt",
+      "file_size_bytes": 571,
+      "summary_word_count": 1871,
+      "processed_at": "2026-01-14T20:30:29.274272",
+      "summary_preview": "# Integration Technical Documentation Summary\n\n## Document Classification\n**Project Type:** Frontend Application - Café/Coffee Shop Menu\n**Integration Category:** REST API Integration (Currently Mocked)\n**Development Phase:** Initial Development (Backend Not Yet Available)\n\n---\n\n## Executive Summary\n\nThis document outlines the technical requirements for a frontend café menu application. The application will display products categorized into coffees, general beverages, and snacks. **Important:** ..."
+    }
+  ]
+}
